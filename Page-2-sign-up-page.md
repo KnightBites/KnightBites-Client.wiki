@@ -13,7 +13,7 @@ The Sign Up Page allows users to create an account by entering their credentials
    - Enabled buttons are shown in gold color.
    - Disabled buttons are shown in gray color.
 - **Register Button**: A button that submits the entered credentials for authentication.
-- ****
+- **Log In Link**: A link that navigates users to the Log In Page.
 
 ## User Flow
 1. The user enters their email in the Email Field.
@@ -26,6 +26,7 @@ The Sign Up Page allows users to create an account by entering their credentials
 
 ## Related Pages
 - Main Food Page
+- Log In Page
 
 
-images
+
