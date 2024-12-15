@@ -15,4 +15,7 @@ The Forgot Password page allows users to get back into their account if they for
 ## Related Pages
 - Log In Page
 
+## Images
+The following image shows the Forgot Password page. Work in Progress.
+
 <img src="https://github.com/user-attachments/assets/e7328883-d206-4de1-8cef-4abd2f30b9eb" width="400" />
