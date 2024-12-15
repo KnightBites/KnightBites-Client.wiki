@@ -56,6 +56,7 @@ The following images show the process to search for items with "burger" in the d
 <img src="https://github.com/user-attachments/assets/40bb4715-593c-44d2-b217-877139cb7109" width="400" />
 <img src="https://github.com/user-attachments/assets/f346e259-8efd-45cc-b64f-7978fea94a62" width="400" />
 
+
 The following images show the process to search for "vegan lunch at the Commons Dining Hall sorted by name (first to last)":
 
 <img src="https://github.com/user-attachments/assets/441b05ca-aefe-4100-b196-713b948a2d7c" width="400" />
