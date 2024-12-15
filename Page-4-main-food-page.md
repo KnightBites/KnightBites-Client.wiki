@@ -53,11 +53,11 @@ The Main Food Page allows users to browse all 582 dishes in the KnightBites data
 
 The following images show the process to search for items with "burger" in the dish name:
 
-![IMG_0297](https://github.com/user-attachments/assets/40bb4715-593c-44d2-b217-877139cb7109)
-![IMG_0298](https://github.com/user-attachments/assets/f346e259-8efd-45cc-b64f-7978fea94a62)
+<img src="https://github.com/user-attachments/assets/40bb4715-593c-44d2-b217-877139cb7109" width="400" />
+<img src="https://github.com/user-attachments/assets/f346e259-8efd-45cc-b64f-7978fea94a62" width="400" />
 
 The following images show the process to search for "vegan lunch at the Commons Dining Hall sorted by name (first to last)":
 
-![IMG_0299](https://github.com/user-attachments/assets/441b05ca-aefe-4100-b196-713b948a2d7c)
-![IMG_0300](https://github.com/user-attachments/assets/3c594229-1a81-4de1-96fc-345d6fbde0c8)
-![IMG_0301](https://github.com/user-attachments/assets/2470db81-e05f-4558-b25c-9e23e16ae683)
+<img src="https://github.com/user-attachments/assets/441b05ca-aefe-4100-b196-713b948a2d7c" width="400" />
+<img src="https://github.com/user-attachments/assets/3c594229-1a81-4de1-96fc-345d6fbde0c8" width="400" />
+<img src="https://github.com/user-attachments/assets/2470db81-e05f-4558-b25c-9e23e16ae683" width="400" />
