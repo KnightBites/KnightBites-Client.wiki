@@ -28,5 +28,5 @@ The Sign Up Page allows users to create an account by entering their credentials
 - Main Food Page
 - Log In Page
 
-![IMG_0291](https://github.com/user-attachments/assets/32a451fd-a2b6-4f4c-9ef1-8c1652c81c42)
-![IMG_0292](https://github.com/user-attachments/assets/d086d1c7-d52b-42f9-bd51-27f183cf876a)
+<img src="https://github.com/user-attachments/assets/32a451fd-a2b6-4f4c-9ef1-8c1652c81c42" width="400" />
+<img src="https://github.com/user-attachments/assets/d086d1c7-d52b-42f9-bd51-27f183cf876a" width="400" />
