@@ -31,6 +31,3 @@ These images show the process of a user logging in
 
 <img src="https://github.com/user-attachments/assets/5fe7db6b-21fd-43cd-b5bb-4dc952abd613" alt="IMG_0289" width="400"/>
 <img src="https://github.com/user-attachments/assets/5c43e8d5-a329-4886-a081-62a95a0b1f07" alt="IMG_0289" width="400"/>
-
-
-
